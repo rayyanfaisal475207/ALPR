@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+opencv-python
+numpy
+Pillow
+ultralytics
+roboflow
+wandb
+jiwer
+matplotlib
+easyocr

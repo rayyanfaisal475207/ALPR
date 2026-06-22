@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit settings
+.streamlit/
+
+# Weights & Biases
+wandb/
+.wandb/
+
+# Project-specific ignored paths (Datasets, Crops, Runs, and Weights)
+dataset/
+plate_crops/
+runs/
+yolov8/runs/
+checkpoints/
+crnn/checkpoints/
+*.pt
+*.pth
+char_mapping.json
